@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poiret+One&family=Raleway:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+    background-image: linear-gradient(to top, #0c78e4, rgb(0, 0, 0));
+    margin: 0%;
+    
+}
+
+.section1{
+    padding: 5px;
+}
+
+.section1 h1{
+    text-align: center;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    
+}
+
+.section1 :hover{
+    color: dodgerblue;
+}
+
+.about-me{
+    color: white;
+    background-color: #1a1919;
+    font-family: "Montserrat" ;
+    font-size: 15px;
+    padding: 50px;
+    text-align: center;
+    justify-content: center;
+}
+
+.about-me p{
+    font-family: "Gowun Dodum" sans-serif;
+    color: dodgerblue;
+    margin: 25px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.about-me img{
+    border-radius: 50px;
+    border-style: inset;
+    border-color: dodgerblue;
+    margin: 5px;
+}
+
+.redes-sociais img {
+    width: 50px;
+}
+
+.redes-sociais #btnLinkdIn {
+    background-color: #2b2929;
+    color: white;
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+    border-style: none;
+}
+
+.redes-sociais #btnLinkdIn:hover {
+    background-color: #104881;
+}
+
+.redes-sociais {
+    display: flex;
+    align-items: center;
+    gap: 0px;
+    background-color: #1a1919;
+    justify-content: center;
+    padding: 5px;
+}
+
+#title-Service{
+    text-align: center;
+    color: white;
+    background-color: #1a1919;
+    margin: 0%;
+    padding: 20px;
+    font-family: "Gowun Dodum";
+}
+
+.Services img{
+    width: 80px;
+    height: 80px;
+    display: block;
+    margin: 0 auto;
+}
+
+.Services{
+    display: flex;
+    justify-content: center;
+    gap: 0px;
+    padding: 1%;
+    color: white;
+    background-color: #1a1919;
+    font-family: "Gowun Dodum";
+    font-size: 15px;
+    flex-wrap: wrap;
+}
+
+.Services li{
+    list-style: none;
+    text-align: center;
+    /*border-radius: 7px;*/
+    /*border-style: inset;*/
+    /*border-color: aliceblue;*/
+    padding: 1px;
+    /*background-color: #2b2929;*/
+    /*border-width: 1px;*/
+    width: 30%;
+}
+
+.Services :hover{
+    background-color: transparent;
+    transform: scale(1.2);
+}
+
+.cursos {
+    background-color: #1a1919;
+    padding: 10px;
+    margin: 0 auto;
+    color: white;
+    font-size: 100%;
+    font-family: "Gowun Dodum";
+}
+
+.cursos h2{
+    text-align: center;
+    background-color: #104881;
+    border-radius: 5px;
+}
+
+.cursos div ul{
+    border-width: 3px;
+    border-radius: 5px;
+    border-color: dodgerblue;
+    border-style: inset;
+    width: 60%;
+    list-style: none;
+    padding: 5px;
+    margin: auto;
+    padding: 20px;
+}
+
+
+
+
+
